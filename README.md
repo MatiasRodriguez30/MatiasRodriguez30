@@ -66,10 +66,3 @@ Servicio centralizado al que otros sistemas les delegan el registro, la verifica
 Parte del trabajo de gestión de cirugías desarrollado en el Hospital Universitario: agenda de quirófano, autorizaciones, pedidos de materiales y evaluación preanestésica.
 
 🔗 [Repositorio](https://github.com/MatiasRodriguez30/AgendaPrequirurgicaHU) · [Demo](https://agenda-prequirurgica-hu.vercel.app)
-
----
-
-## 📊 Estadísticas
-
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=MatiasRodriguez30&show_icons=true&theme=github_dark&hide_border=true&count_private=true)
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=MatiasRodriguez30&layout=compact&theme=github_dark&hide_border=true)
